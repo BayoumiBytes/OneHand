@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/OneHand-project/onehand_front
+[submodule "backend"]
+	path = backend
+	url = https://github.com/OneHand-project/OneHand_backend

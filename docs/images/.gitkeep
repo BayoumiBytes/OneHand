@@ -1,0 +1,30 @@
+# Screenshots Directory
+
+Place your project screenshots and demo GIFs here:
+
+## Required Images
+
+- `banner.png` - Main project banner (1200x400 recommended)
+- `homepage.png` - Landing page screenshot
+- `campaign-details.png` - Campaign detail page
+- `create-campaign.png` - Campaign creation interface
+- `dashboard.png` - User dashboard
+- `mobile-1.png`, `mobile-2.png`, `mobile-3.png` - Mobile views
+
+## Tips for Screenshots
+
+- Use consistent window sizes (1920x1080 for desktop)
+- Include actual data, not lorem ipsum
+- Show key features in action
+- Use tools like:
+  - Chrome DevTools for mobile views
+  - Figma/Canva for banner creation
+  - ScreenToGif for creating GIFs
+  - LICEcap for screen recordings
+
+## GIF Demos
+
+Consider adding:
+- `demo-create-campaign.gif` - Creating a campaign walkthrough
+- `demo-wishlist.gif` - Adding to wishlist
+- `demo-rating.gif` - Submitting a rating
